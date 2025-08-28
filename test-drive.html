@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Test Drive - PlatinumDrive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header>
+        <img src="images/logo.png" alt="PlatinumDrive Logo">
+        <h3>PlatinumDrive</h3>
+        <p>Experience the Drive | Durban</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="test-drive.html" aria-current="page" class="active">Test Drive</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <h1>Book a Test Drive</h1>
+        <p>Experience the power, luxury, and precision of a PlatinumDrive supercar firsthand. We offer test drives in Durban, Umhlanga, and surrounding areas — with select vehicles available for delivery to Johannesburg and Cape Town.</p>
+
+        <div class="highlight-box">
+            <strong>🚗 Available for Test Drive:</strong> Ferrari F8, Lamborghini Urus, Porsche 911 GT3, Rolls-Royce Wraith
+        </div>
+
+        <form action="#" method="POST">
+            <input type="text" name="name" placeholder="Your Full Name" required>
+            <input type="email" name="email" placeholder="Your Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            
+            <label for="vehicle">Vehicle of Interest:</label>
+            <select name="vehicle" id="vehicle">
+                <option value="">Select a Vehicle</option>
+                <option value="Ferrari F8 Tributo">Ferrari F8 Tributo</option>
+                <option value="Lamborghini Urus">Lamborghini Urus</option>
+                <option value="Rolls-Royce Phantom">Rolls-Royce Phantom</option>
+                <option value="Porsche 911 GT3 RS">Porsche 911 GT3 RS</option>
+                <option value="Other">Other (Please specify)</option>
+            </select>
+
+            <label for="date">Preferred Date:</label>
+            <input type="date" name="date" required>
+
+            <label for="time">Preferred Time:</label>
+            <input type="time" name="time" required>
+
+            <textarea name="notes" rows="4" placeholder="Any special requests or questions? (e.g., bring DL, delivery interest)"></textarea>
+
+            <button type="submit" class="cta-button">Book My Test Drive</button>
+            <button type="reset" class="reset-button">Clear</button>
+        </form>
+
+        <div class="info-box">
+            <p><strong>📍 Where?</strong> Test drives start from our Umhlanga showroom. We also offer <em>virtual tours</em> and <em>home delivery</em> for qualified clients.</p>
+            <p><strong>🛂 Bring:</strong> Valid driver’s license and proof of identity. International clients welcome (ID required).</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>📞 +27 31 123 4567 | ✉️ info@platinumdrive.co.za</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="test-drive.html">Test Drive</a></li>
+            </ul>
+        </nav>
+        <p>&copy; 2025 PlatinumDrive. All rights reserved. | Durban, KwaZulu-Natal, South Africa</p>
+        <div class="social-icons">
+            <a href="https://instagram.com/platinumdrive_kzn" aria-label="Follow us on Instagram">
+                <img src="images/instagram.png" alt="">
+            </a>
+            <a href="https://facebook.com/PlatinumDriveDurban" aria-label="Like us on Facebook">
+                <img src="images/facebook.png" alt="">
+            </a>
+            <a href="https://youtube.com/c/PlatinumDriveSA" aria-label="Watch our luxury car tours on YouTube">
+                <img src="images/youtube.png" alt="">
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
